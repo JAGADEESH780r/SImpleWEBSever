@@ -1,29 +1,54 @@
-# Experiment 01 — Simple Webserver
+# SImpleWEBSever
+# EX01 Developing a Simple Webserver
+## Date:30:11:2026
 
-**Course** 19AI414 Fundamentals of Web Application Development
+## AIM:
+To develop a simple webserver to serve html pages and display the Device Specifications of your Laptop.
 
-## Aim
+## DESIGN STEPS:
+### Step 1: 
+HTML content creation.
 
-Serve an HTML page from a Python web server and display examples from the four layers of the TCP/IP protocol suite.
+### Step 2:
+Design of webserver workflow.
 
-## Run locally
+### Step 3:
+Implementation using Python code.
 
-From this folder, open a terminal and run the command below with your name and register number. The server uses Python 3's standard library.
+### Step 4:
+Import the necessary modules.
 
-```powershell
-python server.py --name "Your Name" --register-number "Your Register Number"
+### Step 5:
+Define a custom request handler.
+
+### Step 6:
+Start an HTTP server on a specific port.
+
+### Step 7:
+Run the Python script to serve web pages.
+
+### Step 8:
+Serve the HTML pages.
+
+### Step 9:
+Start the server script and check for errors.
+
+### Step 10:
+Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
+
+## PROGRAM:
 ```
+<!DOCTYPE html>
+<html>
+<body>
+     <h1> this my first project  </h1>
+     <h1> done by jagadeesh</h1>
+</body>
+</html>
+```
+## OUTPUT:
 
-Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/) to see the page. Press **Ctrl+C** in the terminal to stop the server. If another application is using port 8000, add `--port 8002` and open [http://127.0.0.1:8002/](http://127.0.0.1:8002/).
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5a408fd9-5fd6-4273-973d-9fd33647b4bc" />
 
-## Program and output
-
-- [server.py](server.py) starts the HTTP server and supplies the student details to the page.
-- [index.html](index.html) defines the HTML page and protocol table.
-- [output.html](output.html) is the HTML response captured from a test run with demo details. Open it in a browser to view the sample.
-
-The server returned HTTP 200 for the page and HTTP 404 for an unknown route. The test confirmed all four layers and both student fields in the response.
-
-## Reference
-
-[RFC 1122 — Requirements for Internet Hosts, Communication Layers](https://www.rfc-editor.org/rfc/rfc1122.html)
+## RESULT:
+The program for implementing simple webserver is executed successfully.
